@@ -2,19 +2,19 @@
   "files": {
     "domains_1.txt": {
       "rows": 500000,
-      "sha256": "5cd9a804332d6723dc553af4b355730cdc70311c7f632bde924737bd964719ca"
+      "sha256": "f0310c043b2a6fb053c5b469569d4fddb18290e1d64e1a9b0f30c3d9137e2746"
     },
     "domains_2.txt": {
       "rows": 500000,
-      "sha256": "c83c0cea56f3eb0325c92e748f3f9dd287593e3f4d03439ee68cff98d03a3232"
+      "sha256": "189d908676ebbff21911025672331a6407ac7be9d21639961919a8923700755d"
     },
     "domains_3.txt": {
       "rows": 500000,
-      "sha256": "9047f70698793987223fe21e4b2719306e533a38432dedd23cad09225e357172"
+      "sha256": "e9e8ddd7ebe3d0b21b8097d3c6f58cb9474e775255470bb41736680b34857b98"
     },
     "domains_4.txt": {
-      "rows": 43476,
-      "sha256": "5f447ea219a87d70490bc9f005304c17d33e8060f71297ab763225fc9fb3bf94"
+      "rows": 46402,
+      "sha256": "1d01602f6b601c18bdd392a9302d2b49f05f0d6ae6840573e20097e69160a5fc"
     },
     "domains_5.txt": {
       "rows": 500000,
@@ -33,9 +33,9 @@
       "sha256": "0ec1e4bbce430919a9340e238935d5be79bfdc7d22a36c431ed02c634e8408d8"
     },
     "ips.txt": {
-      "rows": 131005,
-      "sha256": "f67d679da31f5e6acc79b7e84684cd07c628eab93d86a1aafc5316ee96d3bdff"
+      "rows": 130062,
+      "sha256": "81b3b7b4a926d98ee618c9b8bd27d851507228e745e3e49115bcfc046e6078c3"
     }
   },
-  "generated_at": "2026-12-18T10:19:14Z"
+  "generated_at": "2026-12-19T09:51:46Z"
 }
